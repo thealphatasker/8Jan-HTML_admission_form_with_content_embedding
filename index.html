@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Admission Form with Content Embedding</title>
+</head>
+
+<body>
+    <div>
+        <h1>Student Admission Form with Content Embedding</h1>
+        <div>
+            <form action="#" method="post">
+                <label for="fullname">Full Name:</label><br />
+                <input size="40" type="text" id="fullname" name="fullname" placeholder="Enter your Name" required />
+                <br />
+                <br />
+                <label for="email">Email Address:</label><br />
+                <input size="40" type="email" id="email" name="email" placeholder="Enter your Email" required />
+                <br />
+                <br />
+                <label for="phone">Phone Number:</label><br />
+                <input size="40" type="tel" id="phone" name="phone" placeholder="Enter your Phone Number" required />
+                <br />
+                <br />
+                <label>Gender:</label><br />
+                <input type="radio" name="gender" value="male" required /> Male
+                <input type="radio" name="gender" value="female" /> Female
+                <input type="radio" name="gender" value="other" /> Other
+                <br />
+                <br />
+                <label>Courses Interested In:</label><br />
+                <input type="checkbox" name="courses" value="computer-science" />
+                Computer Science
+                <input type="checkbox" name="courses" value="engineering" />
+                Engineering
+                <input type="checkbox" name="courses" value="business" /> Business
+                <input type="checkbox" name="courses" value="arts" /> Arts
+                <br />
+                <br />
+                <label for="documents">Attach Documents:</label><br />
+                <input type="file" id="documents" name="documents" />
+                <br />
+                <br />
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+                <br />
+            </form>
+            <br />
+            <hr />
+
+            <h2>Our Location - Arfa Tower, Lahore</h2>
+            <div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.6743087654!2d74.32844731511804!3d31.483119981381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391903f96d3e2e0f%3A0x5b8c6e3c6e3c6e3c!2sArfa%20Software%20Technology%20Park!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"
+                    width="560" height="315" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+            <br />
+            <hr />
+            <h2>Introduction Video</h2>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/5o7HfWDWIuo?si=jVv3Nxv_Bwd6MSxE"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
